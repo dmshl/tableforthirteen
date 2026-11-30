@@ -29,3 +29,7 @@ To be checked: Mar 31, 2027
 ## Kill Criteria
 
 **Kill Criteria SHA-256**: fd58dce894e6a25be70f111594b83af10a1a57c4475184281f92f6a0fe7f17ec 
+
+## Specification
+
+**Specification v 0.9 SHA-256**: b04b1e7ef4406b0a0f0f5ec5bfdffbd8c25987749a267f2ce1b073f4e15e8a8f
