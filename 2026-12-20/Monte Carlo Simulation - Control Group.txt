@@ -1,0 +1,14 @@
+Monte Carlo Simulation - Control Group - 2026-12-20 17:52
+Summary
+
+The Monte Carlo simulation used 10000 runs.
+
+The median of RiskA is 3.50. 90% of the runs lie between 2.98 and 4.03.
+
+The median of PriorityA is 3.25. 90% of the runs lie between 2.73 and 3.78.
+
+The median of RiskV is 4.75. 90% of the runs lie between 3.65 and 5.86.
+
+The median of PriorityV is 4.75. 90% of the runs lie between 3.65 and 5.86.
+
+The median of Diff is 1.49. 90% of the runs lie between 0.277 and 2.73. 1.99% of the runs lie below the lower limit of 0.
