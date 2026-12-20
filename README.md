@@ -33,3 +33,7 @@ To be checked: Mar 31, 2027
 ## Specifications
 
 **Specifications v 0.9 SHA-256**: b04b1e7ef4406b0a0f0f5ec5bfdffbd8c25987749a267f2ce1b073f4e15e8a8f
+
+## Control Group
+
+[The Control Group](https://tableforthirteen.substack.com/p/control-group)
